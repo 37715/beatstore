@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --background: 342 28% 92%; /* #f2e9e4 */
+    --foreground: 240 31% 19%; /* #22223b */
+    --card: 344 24% 83%; /* #c9ada7 */
+    --card-foreground: 240 31% 19%;
+    --popover: 344 24% 83%;
+    --popover-foreground: 240 31% 19%;
+    --primary: 240 31% 19%;
+    --primary-foreground: 344 24% 83%;
+    --secondary: 246 19% 35%; /* #4a4e69 */
+    --secondary-foreground: 342 28% 92%;
+    --muted: 319 13% 58%; /* #9a8c98 */
+    --muted-foreground: 342 28% 92%;
+    --accent: 246 19% 35%;
+    --accent-foreground: 342 28% 92%;
+    --destructive: 342 28% 92%;
+    --destructive-foreground: 240 31% 19%;
+    --border: 344 24% 83%;
+    --input: 344 24% 83%;
+    --ring: 246 19% 35%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 240 31% 19%;
+    --foreground: 342 28% 92%;
+    --card: 240 31% 19%;
+    --card-foreground: 342 28% 92%;
+    --popover: 240 31% 19%;
+    --popover-foreground: 342 28% 92%;
+    --primary: 342 28% 92%;
+    --primary-foreground: 240 31% 19%;
+    --secondary: 246 19% 35%;
+    --secondary-foreground: 342 28% 92%;
+    --muted: 319 13% 58%;
+    --muted-foreground: 342 28% 92%;
+    --accent: 319 13% 58%;
+    --accent-foreground: 342 28% 92%;
+    --destructive: 246 19% 35%;
+    --destructive-foreground: 342 28% 92%;
+    --border: 246 19% 35%;
+    --input: 246 19% 35%;
+    --ring: 342 28% 92%;
+  }
+}
+
+@layer base {
+  * {
+    border-color: #c9ada7;
+  }
+  body {
+    background-color: #f2e9e4;
+    color: #22223b;
+  }
+}
+
+@font-face {
+  font-family: 'Sk-Modernist';
+  src: url('/fonts/Sk-Modernist-Regular.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}

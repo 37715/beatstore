@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="4" width="56" height="56" rx="18" fill="#ffffff"/>
+  <rect x="4" y="4" width="56" height="56" rx="18" stroke="rgba(15,15,15,0.1)" stroke-width="2"/>
+  <text x="50%" y="52%" text-anchor="middle" dominant-baseline="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="700" fill="#0F0F0F" letter-spacing="2">tr</text>
+</svg>

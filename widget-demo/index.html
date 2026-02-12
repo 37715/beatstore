@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beatstore menu widget demo</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      }
+      main {
+        padding: 48px;
+      }
+    </style>
+    <!-- In your real static site, copy these two files from traktrain-react/dist-widget/ -->
+    <link rel="stylesheet" href="../dist-widget/beatstore-menu-widget.css" />
+  </head>
+  <body>
+    <div id="beatstore-menu"></div>
+
+    <main>
+      <h1>Static site demo page</h1>
+      <p>
+        This page simulates a plain static site served by <code>python -m http.server</code>.
+      </p>
+      <p>Try opening the menu and clicking items.</p>
+    </main>
+
+    <script src="../dist-widget/beatstore-menu-widget.js"></script>
+    <script>
+      window.mountBeatstoreMenu(document.getElementById("beatstore-menu"), {
+        backgroundColor: "#ffffff",
+        primaryColor: "#111827",
+        accentColor: "#7c3aed",
+        fontFamily: "system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif",
+        zIndex: 9999,
+      });
+    </script>
+  </body>
+</html>
+
